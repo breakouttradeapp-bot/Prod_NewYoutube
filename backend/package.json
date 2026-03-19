@@ -1,0 +1,26 @@
+{
+  "name": "tubeboost-ai-backend",
+  "version": "1.0.0",
+  "description": "TubeBoost AI Backend - YouTube SEO Content Generator",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "groq-sdk": "^0.7.0",
+    "helmet": "^7.1.0",
+    "joi": "^17.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

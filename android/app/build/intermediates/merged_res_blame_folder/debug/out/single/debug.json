@@ -1,0 +1,166 @@
+[
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_accent_bar_red.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_accent_bar_red.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/font_montserrat_bold.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/font/montserrat_bold.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/xml_backup_rules.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/layout_activity_result.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/menu_home_menu.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/menu/home_menu.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_slide_in_right.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_chip_purple.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_chip_purple.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_slide_out_right.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_ic_logo.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_dot.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_dot.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_shake.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/shake.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_chip_teal.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_chip_teal.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_header_glow.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_header_glow.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_pulse.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/pulse.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_chip_red.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_chip_red.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_dot_accent.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_dot_accent.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_toolbar_gradient.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_toolbar_gradient.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_fade_out.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/layout_activity_home.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/font_montserrat_regular.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/font/montserrat_regular.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_fade_in.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_glow_circle_accent.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_glow_circle_accent.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_ic_search.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/layout_activity_privacy_policy.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_privacy_policy.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/color_input_stroke_color.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/color/input_stroke_color.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/xml_data_extraction_rules.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_fade_in_up.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/fade_in_up.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_slide_in_bottom.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/slide_in_bottom.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_accent_bar_teal.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_accent_bar_teal.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_slide_out_left.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/anim_slide_in_left.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_glow_circle.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_glow_circle.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/layout_activity_splash.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_accent_bar_purple.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_accent_bar_purple.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_button_gradient.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_button_gradient.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_gradient_main.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_gradient_main.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/drawable_bg_button_gradient_teal.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/drawable/bg_button_gradient_teal.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.tubeboost.ai.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

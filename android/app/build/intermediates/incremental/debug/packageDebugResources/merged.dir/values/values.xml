@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEVMBMGA1UECxMMQW5kcm9pZCBUZWFtMRwwGgYDVQQDExNBbmRyb2lkIERlYnVnIEtleTAeFw0xMzA4MjAxMTQzMTJaFw0yMzA4MTgxMTQzMTJaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEVMBMGA1UECxMMQW5kcm9pZCBUZWFtMRwwGgYDVQQDExNBbmRyb2lkIERlYnVnIEtleTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvttGVE527JCtHTPxdkZVrurHaFJrBjQJnWqS9PaCXMKm7MBlnPJecCpT76U8ZtlF2HJZB6bM2+2UOmRtMPDd0l1SJl0fFtePYbVCj0Yib+JqNqGm5W4M7LD0G1v4sAu1o3QLGM6nV2NKKuqIqDNrSYkD7GHM3i3oGUjBikZB9OqHmNJEqHa2u1y5Vz4c5dBi6M9g13dYSG7pTmZKQm7oCMEfDY+5wDTqAhq7yNHDCKL1qvimTLHJvTvEbZwRCTT3bpQLJFuIMqHoSo0gS1vCwOFBklhKvDiSbwJ8m38g3MCMB4AA+j8CAwEAAaOBpDCBoTAdBgNVHQ4EFgQUAEMY7I5kM6OuvD/wqXTlPiUWVPowHwYDVR0jBBgwFoAUAEMY7I5kM6OuvD/wqXTlPiUWVPowDwYDVR0TAQH/BAUwAwEB/zAxBgNVHR8EKjAoMCagJKAihiBodHRwczovL3d3dy5leGFtcGxlLmNvbS9jcmwuY3JsMA0GCSqGSIb3DQEBBAUAA4IBAQBiMEfhMGH9l1ZKBqpP9RgBZ2xWYvPcm4J0FBLsZVN0hg4Z5y7JZMqVkPMqiQPIJfKvv3kXkCwEDumH2KVCR7mJ5ZA/gqVNDQUFx3PGCGqAoKmC5sJUHnuF2Q5sxMvCq+/mInhc4K/kzGGWGYN1bJb5JKq5a1+2M5a6A0MN7i5J4o6Xd1lJtxvZz2zF0SXa9O6Jbr/kMg5H7r4t6iCXV3T4P0Pc3YK9vXt1H3v4oN5tRdmFsyIjxzV9mUlTvJ5M9qNaB
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSNwBwXISKVHepHv8t0XF/gyAsYa9eYFA3xtXV/KdQnX3RVLoqa0a85EjUUs9strRoC5YMh7/g5GuEAB8pFRi6fSRgnkThHaFKDgTjQjHMmEQmqbWf5YWMS2cL4ZNz4OP6kfSGOXiSMOBLKCpAi8VGJJJDcfTKbpf+o91o3RKHIrKxeFt5JgROq1WiNJRLghBUJMSqcRep5LYnfJhHhIzVECzZ5fGSQ7lp8bLPqr0M8zJ4HMhZIkGkwIDAQABo4HjMIHgMB0GA1UdDgQWBBR2kgsLkSGbNQAjJNnhNIOKFPXKgjCBrQYDVR0jBIGlMIGigBR2kgsLkSGbNQAjJNnhNIOKFPXKgqF4pHYwdDELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC0dvb2dsZSBJbmMuMRAwDgYDVQQLEwdBbmRyb2lkMRAwDgYDVQQDEwdBbmRyb2lkggkAwmCHRmRKMI0wDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQQFAAOCAQEApXnzN6DJNB+K8WFrNskDoKFbluBPNRJPPe0K02MKHI1bpBNJX9Hag45CJvD8UbPJJL5qJz8FGmhSHMrFlQ+2EFxpOeJMNJ1GH2vH1SFDX/iy7CkiHFV3gL+8T0bOy6nKHO5fXLn6qMpKEGIvZ+8jR2kLJkGG7kLBG9F6HNIknMEKgZQLYDAVkX4o5u3v3GDKA==
+        </item>
+    </string-array>
+    <color name="accent_blue">#8BB8FF</color>
+    <color name="accent_red">#FF6B6B</color>
+    <color name="accent_teal">#00F5A0</color>
+    <color name="accent_teal_dark">#00C9A7</color>
+    <color name="bg_card">#1E293B</color>
+    <color name="bg_dark">#0F172A</color>
+    <color name="bg_input">#0D1B2E</color>
+    <color name="black">#000000</color>
+    <color name="primary_end">#2575FC</color>
+    <color name="primary_start">#6A11CB</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_body">#CBD5E1</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_secondary">#8BB8FF</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">TubeBoost AI</string>
+    <string name="app_tagline">Grow Your YouTube Faster</string>
+    <string name="copied">Copied to clipboard!</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection. Please check your network.</string>
+    <string name="generate_btn">✨ Generate SEO</string>
+    <string name="input_hint">e.g. youtube seo tips</string>
+    <string name="loading_text">Generating SEO magic…</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <style name="Theme.TubeBoostAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_start</item>
+        <item name="colorPrimaryVariant">@color/primary_end</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_teal</item>
+        <item name="colorOnSecondary">@color/bg_dark</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.TubeBoostAI.Splash" parent="Theme.TubeBoostAI">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="ToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:fontFamily">@font/montserrat_bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Widget.TubeBoost.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/bg_button_gradient</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/montserrat_bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>

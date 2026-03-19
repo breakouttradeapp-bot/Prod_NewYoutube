@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.tubeboost.ai.app-mergeDebugResources-49:/layout/activity_privacy_policy.xml",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_privacy_policy.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-mergeDebugResources-49:/layout/activity_result.xml",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-mergeDebugResources-49:/layout/activity_splash.xml",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.tubeboost.ai.app-mergeDebugResources-49:/layout/activity_home.xml",
+        "source": "com.tubeboost.ai.app-main-52:/layout/activity_home.xml"
+    }
+]

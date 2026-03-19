@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer gradient circle background -->
+    <path
+        android:pathData="M60,10 A50,50 0 1,1 59.99,10 Z"
+        android:fillColor="#6A11CB"/>
+
+    <!-- Inner highlight -->
+    <path
+        android:pathData="M60,15 A45,45 0 1,1 59.99,15 Z"
+        android:fillColor="#2575FC"
+        android:fillAlpha="0.5"/>
+
+    <!-- Play button triangle (YouTube style) -->
+    <path
+        android:pathData="M46,38 L46,82 L86,60 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- AI spark dots -->
+    <path
+        android:pathData="M90,25 A5,5 0 1,1 89.99,25 Z"
+        android:fillColor="#00F5A0"/>
+    <path
+        android:pathData="M98,38 A3,3 0 1,1 97.99,38 Z"
+        android:fillColor="#FF6B6B"/>
+    <path
+        android:pathData="M95,15 A3,3 0 1,1 94.99,15 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"/>
+</vector>

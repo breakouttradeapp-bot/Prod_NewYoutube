@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TubeBoost AI</string>
+    <string name="app_tagline">Grow Your YouTube Faster</string>
+    <string name="generate_btn">✨ Generate SEO</string>
+    <string name="loading_text">Generating SEO magic…</string>
+    <string name="error_network">No internet connection. Please check your network.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="copied">Copied to clipboard!</string>
+    <string name="input_hint">e.g. youtube seo tips</string>
+    <string name="privacy_policy">Privacy Policy</string>
+</resources>

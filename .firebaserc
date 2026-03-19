@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "march2026youtbute",
+    "prod": "tubeboostai-f4c22"
+  },
+  "targets": {},
+  "etags": {}
+}
